@@ -1,7 +1,7 @@
 # Direct dependencies only. System torch/CUDA is intentionally not listed:
 # the server image supplies a working torch 2.7.0a0+cu128 stack.
 transformers>=4.51,<4.53
-datasets>=3.5,<3.7
+datasets>=5.0.1,<5.1
 peft>=0.15,<0.16
 trl>=0.16,<0.18
 accelerate>=1.6,<1.8
